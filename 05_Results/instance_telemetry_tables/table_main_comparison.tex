@@ -1,0 +1,84 @@
+\begin{table*}[t]
+\centering
+\caption{Proactive Failure Detection Performance Across Regimes (Random Forest Base Model)}
+\label{tab:main_comparison}
+\begin{tabular}{lllrrrrr}
+\toprule
+dataset & regime & method & auroc & pr\_auc & aurc & risk\_at\_80 & ece \\
+\midrule
+Adult Income & Clean & MSP (Hendrycks \& Gimpel, 2017) & 0.850100 & 0.380100 & 0.034200 & 0.064900 & 0.018000 \\
+Adult Income & Clean & Shift-Only (Rabanser et al.) & 0.697200 & 0.252000 & 0.072700 & 0.091900 & 0.005800 \\
+Adult Income & Clean & Uncertainty-Only (Corbiere-style) & 0.839800 & 0.355000 & 0.035800 & 0.070000 & 0.012300 \\
+Adult Income & Clean & Proposed Meta-LR (14 signals) & 0.847600 & 0.372700 & 0.034300 & 0.066000 & 0.004100 \\
+Adult Income & Clean & Proposed Meta-RF (14 signals) & 0.845100 & 0.366500 & 0.034600 & 0.067200 & 0.008900 \\
+Adult Income & Clean & Proposed Meta-XGB (14 signals) & 0.847000 & 0.368800 & 0.034500 & 0.067500 & 0.009400 \\
+Adult Income & Compound & MSP (Hendrycks \& Gimpel, 2017) & 0.752100 & 0.469400 & 0.139900 & 0.225900 & 0.070900 \\
+Adult Income & Compound & Shift-Only (Rabanser et al.) & 0.615800 & 0.359100 & 0.215100 & 0.254400 & 0.035200 \\
+Adult Income & Compound & Uncertainty-Only (Corbiere-style) & 0.810900 & 0.603400 & 0.119800 & 0.190900 & 0.038700 \\
+Adult Income & Compound & Proposed Meta-LR (14 signals) & 0.759800 & 0.485700 & 0.136300 & 0.223400 & 0.029200 \\
+Adult Income & Compound & Proposed Meta-RF (14 signals) & 0.814600 & 0.624400 & 0.118500 & 0.189200 & 0.034300 \\
+Adult Income & Compound & Proposed Meta-XGB (14 signals) & 0.816000 & 0.623700 & 0.117400 & 0.189300 & 0.020200 \\
+Adult Income & Natural Shift & MSP (Hendrycks \& Gimpel, 2017) & 0.813600 & 0.404500 & 0.058200 & 0.106300 & 0.019100 \\
+Adult Income & Natural Shift & Shift-Only (Rabanser et al.) & 0.629600 & 0.244500 & 0.120200 & 0.145600 & 0.021300 \\
+Adult Income & Natural Shift & Uncertainty-Only (Corbiere-style) & 0.800900 & 0.366200 & 0.060800 & 0.113000 & 0.014200 \\
+Adult Income & Natural Shift & Proposed Meta-LR (14 signals) & 0.808700 & 0.387000 & 0.059300 & 0.108800 & 0.012000 \\
+Adult Income & Natural Shift & Proposed Meta-RF (14 signals) & 0.805100 & 0.386400 & 0.060100 & 0.111900 & 0.013400 \\
+Adult Income & Natural Shift & Proposed Meta-XGB (14 signals) & 0.802900 & 0.380700 & 0.060500 & 0.112200 & 0.012400 \\
+Adult Income & Mixed Stream & MSP (Hendrycks \& Gimpel, 2017) & 0.805700 & 0.413500 & 0.068100 & 0.125200 & 0.015200 \\
+Adult Income & Mixed Stream & Shift-Only (Rabanser et al.) & 0.670600 & 0.296700 & 0.118400 & 0.152100 & 0.007600 \\
+Adult Income & Mixed Stream & Uncertainty-Only (Corbiere-style) & 0.820600 & 0.474800 & 0.064900 & 0.118900 & 0.006600 \\
+Adult Income & Mixed Stream & Proposed Meta-LR (14 signals) & 0.813300 & 0.432600 & 0.066300 & 0.121700 & 0.003700 \\
+Adult Income & Mixed Stream & Proposed Meta-RF (14 signals) & 0.825500 & 0.496300 & 0.063600 & 0.116100 & 0.007700 \\
+Adult Income & Mixed Stream & Proposed Meta-XGB (14 signals) & 0.825600 & 0.495700 & 0.063500 & 0.116800 & 0.006100 \\
+Beijing PM2.5 & Clean & MSP (Hendrycks \& Gimpel, 2017) & 0.738300 & 0.419100 & 0.115400 & 0.168600 & 0.017100 \\
+Beijing PM2.5 & Clean & Shift-Only (Rabanser et al.) & 0.559000 & 0.248200 & 0.195200 & 0.211800 & 0.106400 \\
+Beijing PM2.5 & Clean & Uncertainty-Only (Corbiere-style) & 0.711500 & 0.366100 & 0.122500 & 0.180900 & 0.111100 \\
+Beijing PM2.5 & Clean & Proposed Meta-LR (14 signals) & 0.737300 & 0.403900 & 0.114800 & 0.165200 & 0.060000 \\
+Beijing PM2.5 & Clean & Proposed Meta-RF (14 signals) & 0.732100 & 0.369200 & 0.112600 & 0.170400 & 0.056300 \\
+Beijing PM2.5 & Clean & Proposed Meta-XGB (14 signals) & 0.715800 & 0.352100 & 0.118900 & 0.178700 & 0.045300 \\
+Beijing PM2.5 & Compound & MSP (Hendrycks \& Gimpel, 2017) & 0.561200 & 0.464500 & 0.364500 & 0.377400 & 0.115000 \\
+Beijing PM2.5 & Compound & Shift-Only (Rabanser et al.) & 0.527300 & 0.424800 & 0.383900 & 0.393600 & 0.034000 \\
+Beijing PM2.5 & Compound & Uncertainty-Only (Corbiere-style) & 0.562200 & 0.448000 & 0.362100 & 0.381700 & 0.046200 \\
+Beijing PM2.5 & Compound & Proposed Meta-LR (14 signals) & 0.562700 & 0.452400 & 0.358300 & 0.381400 & 0.062500 \\
+Beijing PM2.5 & Compound & Proposed Meta-RF (14 signals) & 0.570100 & 0.461100 & 0.354700 & 0.384700 & 0.021800 \\
+Beijing PM2.5 & Compound & Proposed Meta-XGB (14 signals) & 0.557200 & 0.443700 & 0.359700 & 0.390600 & 0.043600 \\
+Beijing PM2.5 & Natural Shift & MSP (Hendrycks \& Gimpel, 2017) & 0.709400 & 0.411400 & 0.145100 & 0.201700 & 0.004100 \\
+Beijing PM2.5 & Natural Shift & Shift-Only (Rabanser et al.) & 0.581200 & 0.300700 & 0.208900 & 0.234800 & 0.068300 \\
+Beijing PM2.5 & Natural Shift & Uncertainty-Only (Corbiere-style) & 0.693100 & 0.393400 & 0.153500 & 0.207300 & 0.096300 \\
+Beijing PM2.5 & Natural Shift & Proposed Meta-LR (14 signals) & 0.718100 & 0.415200 & 0.142000 & 0.197800 & 0.051700 \\
+Beijing PM2.5 & Natural Shift & Proposed Meta-RF (14 signals) & 0.712600 & 0.400300 & 0.143200 & 0.202200 & 0.042400 \\
+Beijing PM2.5 & Natural Shift & Proposed Meta-XGB (14 signals) & 0.708000 & 0.390600 & 0.143800 & 0.208400 & 0.036400 \\
+Beijing PM2.5 & Mixed Stream & MSP (Hendrycks \& Gimpel, 2017) & 0.690600 & 0.420800 & 0.168800 & 0.224000 & 0.017100 \\
+Beijing PM2.5 & Mixed Stream & Shift-Only (Rabanser et al.) & 0.591400 & 0.325500 & 0.220700 & 0.249100 & 0.064300 \\
+Beijing PM2.5 & Mixed Stream & Uncertainty-Only (Corbiere-style) & 0.669900 & 0.394600 & 0.179300 & 0.230100 & 0.077500 \\
+Beijing PM2.5 & Mixed Stream & Proposed Meta-LR (14 signals) & 0.709300 & 0.424500 & 0.157600 & 0.223100 & 0.050000 \\
+Beijing PM2.5 & Mixed Stream & Proposed Meta-RF (14 signals) & 0.705600 & 0.410200 & 0.157700 & 0.224600 & 0.040000 \\
+Beijing PM2.5 & Mixed Stream & Proposed Meta-XGB (14 signals) & 0.698300 & 0.398700 & 0.160300 & 0.231600 & 0.035500 \\
+Electricity ELEC2 & Clean & MSP (Hendrycks \& Gimpel, 2017) & 0.694000 & 0.378600 & 0.137800 & 0.181400 & 0.073800 \\
+Electricity ELEC2 & Clean & Shift-Only (Rabanser et al.) & 0.547600 & 0.244500 & 0.199000 & 0.230100 & 0.056300 \\
+Electricity ELEC2 & Clean & Uncertainty-Only (Corbiere-style) & 0.649900 & 0.346300 & 0.167300 & 0.189900 & 0.034900 \\
+Electricity ELEC2 & Clean & Proposed Meta-LR (14 signals) & 0.699600 & 0.387400 & 0.135100 & 0.183400 & 0.089300 \\
+Electricity ELEC2 & Clean & Proposed Meta-RF (14 signals) & 0.688900 & 0.371800 & 0.137300 & 0.188900 & 0.091200 \\
+Electricity ELEC2 & Clean & Proposed Meta-XGB (14 signals) & 0.688700 & 0.360500 & 0.136600 & 0.193600 & 0.109900 \\
+Electricity ELEC2 & Compound & MSP (Hendrycks \& Gimpel, 2017) & 0.611200 & 0.450100 & 0.295400 & 0.324700 & 0.215700 \\
+Electricity ELEC2 & Compound & Shift-Only (Rabanser et al.) & 0.561000 & 0.394900 & 0.312900 & 0.353400 & 0.086700 \\
+Electricity ELEC2 & Compound & Uncertainty-Only (Corbiere-style) & 0.607900 & 0.447200 & 0.296800 & 0.325300 & 0.153400 \\
+Electricity ELEC2 & Compound & Proposed Meta-LR (14 signals) & 0.609400 & 0.461100 & 0.295800 & 0.323300 & 0.122000 \\
+Electricity ELEC2 & Compound & Proposed Meta-RF (14 signals) & 0.643500 & 0.482000 & 0.273500 & 0.318900 & 0.086300 \\
+Electricity ELEC2 & Compound & Proposed Meta-XGB (14 signals) & 0.647400 & 0.488700 & 0.266000 & 0.317900 & 0.071700 \\
+Electricity ELEC2 & Natural Shift & MSP (Hendrycks \& Gimpel, 2017) & 0.579000 & 0.355300 & 0.239700 & 0.257700 & 0.197200 \\
+Electricity ELEC2 & Natural Shift & Shift-Only (Rabanser et al.) & 0.499600 & 0.281900 & 0.281700 & 0.287000 & 0.090200 \\
+Electricity ELEC2 & Natural Shift & Uncertainty-Only (Corbiere-style) & 0.543500 & 0.339700 & 0.267700 & 0.258000 & 0.116800 \\
+Electricity ELEC2 & Natural Shift & Proposed Meta-LR (14 signals) & 0.598000 & 0.358700 & 0.229500 & 0.258100 & 0.060100 \\
+Electricity ELEC2 & Natural Shift & Proposed Meta-RF (14 signals) & 0.604700 & 0.375700 & 0.226700 & 0.255100 & 0.096000 \\
+Electricity ELEC2 & Natural Shift & Proposed Meta-XGB (14 signals) & 0.619700 & 0.383800 & 0.221100 & 0.252700 & 0.074900 \\
+Electricity ELEC2 & Mixed Stream & MSP (Hendrycks \& Gimpel, 2017) & 0.588600 & 0.367500 & 0.238400 & 0.255400 & 0.186100 \\
+Electricity ELEC2 & Mixed Stream & Shift-Only (Rabanser et al.) & 0.514400 & 0.291300 & 0.273800 & 0.287500 & 0.084400 \\
+Electricity ELEC2 & Mixed Stream & Uncertainty-Only (Corbiere-style) & 0.562100 & 0.353900 & 0.260100 & 0.256200 & 0.111600 \\
+Electricity ELEC2 & Mixed Stream & Proposed Meta-LR (14 signals) & 0.609400 & 0.371300 & 0.225600 & 0.257000 & 0.067400 \\
+Electricity ELEC2 & Mixed Stream & Proposed Meta-RF (14 signals) & 0.622200 & 0.392900 & 0.220000 & 0.252600 & 0.093700 \\
+Electricity ELEC2 & Mixed Stream & Proposed Meta-XGB (14 signals) & 0.631900 & 0.396800 & 0.215600 & 0.251500 & 0.077200 \\
+\bottomrule
+\end{tabular}
+
+\end{table*}

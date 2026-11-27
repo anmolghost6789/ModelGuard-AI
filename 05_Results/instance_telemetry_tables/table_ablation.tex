@@ -1,0 +1,36 @@
+\begin{table*}[t]
+\centering
+\caption{Telemetry Pillar Ablation Study on Mixed Production Stream}
+\label{tab:ablation}
+\begin{tabular}{llrrrrr}
+\toprule
+dataset & ablation & n\_features & auroc & pr\_auc & aurc & risk\_at\_80 \\
+\midrule
+Adult Income & Quality-Only & 4 & 0.649600 & 0.281500 & 0.124100 & 0.159400 \\
+Adult Income & Shift-Only & 4 & 0.670600 & 0.296700 & 0.118400 & 0.152100 \\
+Adult Income & Uncertainty-Only & 5 & 0.820600 & 0.474800 & 0.064900 & 0.118900 \\
+Adult Income & Quality+Shift & 8 & 0.688600 & 0.312700 & 0.110800 & 0.151000 \\
+Adult Income & Uncertainty+Quality & 9 & 0.827500 & 0.497400 & 0.063100 & 0.115500 \\
+Adult Income & Uncertainty+Shift & 9 & 0.822000 & 0.479500 & 0.064400 & 0.117900 \\
+Adult Income & 3-Pillars (No Stability) & 13 & 0.825400 & 0.490500 & 0.063500 & 0.117100 \\
+Adult Income & Full Multi-Signal (Proposed) & 14 & 0.825600 & 0.495700 & 0.063500 & 0.116800 \\
+Beijing PM2.5 & Quality-Only & 4 & 0.583600 & 0.328300 & 0.226000 & 0.248800 \\
+Beijing PM2.5 & Shift-Only & 4 & 0.591400 & 0.325500 & 0.220700 & 0.249100 \\
+Beijing PM2.5 & Uncertainty-Only & 5 & 0.669900 & 0.394600 & 0.179300 & 0.230100 \\
+Beijing PM2.5 & Quality+Shift & 8 & 0.610900 & 0.337300 & 0.208200 & 0.246400 \\
+Beijing PM2.5 & Uncertainty+Quality & 9 & 0.695700 & 0.401800 & 0.162300 & 0.230700 \\
+Beijing PM2.5 & Uncertainty+Shift & 9 & 0.690800 & 0.394600 & 0.164600 & 0.230700 \\
+Beijing PM2.5 & 3-Pillars (No Stability) & 13 & 0.697200 & 0.397600 & 0.160800 & 0.230800 \\
+Beijing PM2.5 & Full Multi-Signal (Proposed) & 14 & 0.698300 & 0.398700 & 0.160300 & 0.231600 \\
+Electricity ELEC2 & Quality-Only & 4 & 0.596600 & 0.347500 & 0.228900 & 0.266400 \\
+Electricity ELEC2 & Shift-Only & 4 & 0.514400 & 0.291300 & 0.273800 & 0.287500 \\
+Electricity ELEC2 & Uncertainty-Only & 5 & 0.562100 & 0.353900 & 0.260100 & 0.256200 \\
+Electricity ELEC2 & Quality+Shift & 8 & 0.622700 & 0.373100 & 0.218200 & 0.255800 \\
+Electricity ELEC2 & Uncertainty+Quality & 9 & 0.623200 & 0.384800 & 0.217300 & 0.253800 \\
+Electricity ELEC2 & Uncertainty+Shift & 9 & 0.589300 & 0.348700 & 0.235900 & 0.265000 \\
+Electricity ELEC2 & 3-Pillars (No Stability) & 13 & 0.627600 & 0.388800 & 0.217300 & 0.252400 \\
+Electricity ELEC2 & Full Multi-Signal (Proposed) & 14 & 0.631900 & 0.396800 & 0.215600 & 0.251500 \\
+\bottomrule
+\end{tabular}
+
+\end{table*}

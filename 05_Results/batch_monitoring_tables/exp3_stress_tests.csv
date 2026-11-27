@@ -1,0 +1,33 @@
+Dataset,dataset_key,Condition,Obs Quality Score,Mean PSI,Mean Entropy,Baseline Macro F1,Observed Macro F1,Relative F1 Drop %,Actual Failure (>=15%),Predicted Failure Prob,Alert Status
+UCI Bike Sharing (Mobility),bike_sharing,Clean Baseline,0.8948,1.0342,0.6979,0.9049,0.9049,0.0,0,0.0735,NORMAL
+UCI Bike Sharing (Mobility),bike_sharing,Missingness (35%),0.3392,10.2693,0.7811,0.9049,0.5506,39.15,1,0.9968,HIGH RISK
+UCI Bike Sharing (Mobility),bike_sharing,Gaussian Noise (1.2 std),0.6371,0.8806,0.7811,0.9049,0.8524,5.8,0,0.0291,NORMAL
+UCI Bike Sharing (Mobility),bike_sharing,Outlier Spikes (15%),0.1952,0.9694,0.7341,0.9049,0.8864,2.05,0,0.0187,NORMAL
+UCI Bike Sharing (Mobility),bike_sharing,Covariate Shift (+1.8 std),0.4716,2.2074,0.8772,0.9049,0.7232,20.08,1,0.9471,HIGH RISK
+UCI Bike Sharing (Mobility),bike_sharing,Covariate Shift (-1.8 std),0.7493,2.3423,0.8832,0.9049,0.9095,-0.51,0,0.0539,NORMAL
+UCI Bike Sharing (Mobility),bike_sharing,Categorical Shift (50%),0.895,0.6727,0.774,0.9049,0.8873,1.95,0,0.0362,NORMAL
+UCI Bike Sharing (Mobility),bike_sharing,Compound Stress (Multi),0.1147,10.4243,0.9096,0.9049,0.6382,29.48,1,0.9974,HIGH RISK
+UCI Beijing PM2.5 (IoT Sensors),beijing_pm25,Clean Baseline,0.9304,0.4414,0.8641,0.6608,0.6608,0.0,0,0.0903,NORMAL
+UCI Beijing PM2.5 (IoT Sensors),beijing_pm25,Missingness (35%),0.3807,4.1944,0.9095,0.6608,0.6326,4.27,0,0.1035,NORMAL
+UCI Beijing PM2.5 (IoT Sensors),beijing_pm25,Gaussian Noise (1.2 std),0.4096,1.6649,0.8908,0.6608,0.595,9.95,0,0.1117,NORMAL
+UCI Beijing PM2.5 (IoT Sensors),beijing_pm25,Outlier Spikes (15%),0.2077,0.5686,0.8783,0.6608,0.6366,3.65,0,0.0641,NORMAL
+UCI Beijing PM2.5 (IoT Sensors),beijing_pm25,Covariate Shift (+1.8 std),0.2509,3.5338,0.9519,0.6608,0.4709,28.73,1,0.9224,HIGH RISK
+UCI Beijing PM2.5 (IoT Sensors),beijing_pm25,Covariate Shift (-1.8 std),0.4445,3.6554,0.8431,0.6608,0.4316,34.68,1,0.9816,HIGH RISK
+UCI Beijing PM2.5 (IoT Sensors),beijing_pm25,Categorical Shift (50%),0.9302,0.7026,0.8608,0.6608,0.6476,1.99,0,0.0877,NORMAL
+UCI Beijing PM2.5 (IoT Sensors),beijing_pm25,Compound Stress (Multi),0.0,5.7517,0.9127,0.6608,0.5334,19.28,1,0.7176,HIGH RISK
+NSW Electricity ELEC2 (Grid),electricity_elec2,Clean Baseline,0.3718,0.146,0.4952,0.6999,0.6999,0.0,0,0.0156,NORMAL
+NSW Electricity ELEC2 (Grid),electricity_elec2,Missingness (35%),0.0,2.2184,0.7035,0.6999,0.6747,3.59,0,0.0864,NORMAL
+NSW Electricity ELEC2 (Grid),electricity_elec2,Gaussian Noise (1.2 std),0.0,0.1293,0.5364,0.6999,0.6201,11.39,0,0.0071,NORMAL
+NSW Electricity ELEC2 (Grid),electricity_elec2,Outlier Spikes (15%),0.0,0.0995,0.5181,0.6999,0.6677,4.6,0,0.0179,NORMAL
+NSW Electricity ELEC2 (Grid),electricity_elec2,Covariate Shift (+1.8 std),0.0,1.5326,0.3588,0.6999,0.4431,36.69,1,0.9874,HIGH RISK
+NSW Electricity ELEC2 (Grid),electricity_elec2,Covariate Shift (-1.8 std),0.0,2.0133,0.8908,0.6999,0.5992,14.39,0,0.3246,NORMAL
+NSW Electricity ELEC2 (Grid),electricity_elec2,Categorical Shift (50%),0.3718,0.2816,0.4581,0.6999,0.7305,-4.38,0,0.0819,NORMAL
+NSW Electricity ELEC2 (Grid),electricity_elec2,Compound Stress (Multi),0.0,2.5918,0.5018,0.6999,0.5472,21.81,1,0.9687,HIGH RISK
+UCI Adult Census (Tabular),adult_income,Clean Baseline,0.9335,0.0015,0.4721,0.7825,0.7825,0.0,0,0.0014,NORMAL
+UCI Adult Census (Tabular),adult_income,Missingness (35%),0.4319,1.6468,0.634,0.7825,0.7098,9.29,0,0.0102,NORMAL
+UCI Adult Census (Tabular),adult_income,Gaussian Noise (1.2 std),0.4956,0.9481,0.583,0.7825,0.6412,18.06,1,0.8314,HIGH RISK
+UCI Adult Census (Tabular),adult_income,Outlier Spikes (15%),0.3069,0.1141,0.5183,0.7825,0.7123,8.97,0,0.0062,NORMAL
+UCI Adult Census (Tabular),adult_income,Covariate Shift (+1.8 std),0.5744,2.1001,0.7647,0.7825,0.1792,77.1,1,0.9933,HIGH RISK
+UCI Adult Census (Tabular),adult_income,Covariate Shift (-1.8 std),0.3563,1.9139,0.5484,0.7825,0.5839,25.39,1,0.9962,HIGH RISK
+UCI Adult Census (Tabular),adult_income,Categorical Shift (50%),0.9476,0.3454,0.5169,0.7825,0.7503,4.12,0,0.0013,NORMAL
+UCI Adult Census (Tabular),adult_income,Compound Stress (Multi),0.1315,2.0227,0.7072,0.7825,0.4887,37.54,1,0.9974,HIGH RISK

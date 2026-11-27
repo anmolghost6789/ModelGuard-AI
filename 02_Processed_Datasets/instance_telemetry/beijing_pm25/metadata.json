@@ -1,0 +1,29 @@
+{
+  "dataset": "beijing_pm25",
+  "num_cols": [
+    "month",
+    "hour",
+    "DEWP",
+    "TEMP",
+    "PRES",
+    "Iws",
+    "Is",
+    "Ir"
+  ],
+  "cat_cols": [
+    "cbwd"
+  ],
+  "feature_cols": [
+    "month",
+    "hour",
+    "DEWP",
+    "TEMP",
+    "PRES",
+    "Iws",
+    "Is",
+    "Ir",
+    "cbwd"
+  ],
+  "shift_description": "Temporal shift: 2010-2012 -> 2013-2014 seasonal meteorological drift",
+  "n_transformed_features": 12
+}

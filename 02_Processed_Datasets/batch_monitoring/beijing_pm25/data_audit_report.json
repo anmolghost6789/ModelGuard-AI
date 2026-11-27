@@ -1,0 +1,46 @@
+{
+  "raw_rows": 43824,
+  "raw_cols": 13,
+  "raw_missing_cells": 2067,
+  "raw_duplicate_rows": 0,
+  "clean_rows": 41757,
+  "clean_cols": 11,
+  "clean_missing_cells": 0,
+  "clean_duplicate_rows": 3,
+  "dropped_leakage_or_id_cols": [
+    "No",
+    "year"
+  ],
+  "cleaning_notes": [
+    "Removed 2067 rows with naturally missing target sensor reading (pm2.5 = NaN).",
+    "Removed row counter 'No' and calendar 'year' to avoid timeline leakage.",
+    "Defined hazardous air quality target using 2010-2011 training median pm2.5 >= 75.0 ug/m3."
+  ],
+  "window_size": 336,
+  "splits": {
+    "train": {
+      "rows": 16123,
+      "pos_rate": 0.5026359858587112,
+      "raw_missing_rate": 0.0,
+      "label": "2010-2011"
+    },
+    "val": {
+      "rows": 4218,
+      "pos_rate": 0.5068752963489805,
+      "raw_missing_rate": 0.0,
+      "label": "H1 2012"
+    },
+    "test": {
+      "rows": 4077,
+      "pos_rate": 0.4419916605347069,
+      "raw_missing_rate": 0.0,
+      "label": "H2 2012"
+    },
+    "future": {
+      "rows": 17339,
+      "pos_rate": 0.48468769825249436,
+      "raw_missing_rate": 0.0,
+      "label": "2013-2014 (51 biweekly batches)"
+    }
+  }
+}

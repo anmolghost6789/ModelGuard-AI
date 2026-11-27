@@ -1,0 +1,127 @@
+dataset,regime,feature,pillar,mean_abs_shap,pct_contribution
+Adult Income,Clean,dq_missing_frac,Quality,0.05219,1.73
+Adult Income,Clean,dq_range_violation_frac,Quality,0.03012,1.0
+Adult Income,Clean,dq_max_abs_z,Quality,0.09757,3.24
+Adult Income,Clean,dq_mean_abs_z,Quality,0.06249,2.08
+Adult Income,Clean,shift_mahalanobis,Shift,0.0517,1.72
+Adult Income,Clean,shift_knn_dist,Shift,0.05813,1.93
+Adult Income,Clean,shift_iforest_anom,Shift,0.18349,6.1
+Adult Income,Clean,shift_rare_cat_frac,Shift,0.04495,1.49
+Adult Income,Clean,unc_max_prob,Uncertainty,1.50484,49.99
+Adult Income,Clean,unc_entropy,Uncertainty,0.57416,19.07
+Adult Income,Clean,unc_margin,Uncertainty,0.16292,5.41
+Adult Income,Clean,unc_logit_abs,Uncertainty,0.0,0.0
+Adult Income,Clean,unc_ens_std,Uncertainty,0.15102,5.02
+Adult Income,Clean,stab_local_flip_rate,Stability,0.03681,1.22
+Adult Income,Compound,dq_missing_frac,Quality,0.08774,3.79
+Adult Income,Compound,dq_range_violation_frac,Quality,0.0571,2.46
+Adult Income,Compound,dq_max_abs_z,Quality,0.1124,4.85
+Adult Income,Compound,dq_mean_abs_z,Quality,0.07055,3.04
+Adult Income,Compound,shift_mahalanobis,Shift,0.0324,1.4
+Adult Income,Compound,shift_knn_dist,Shift,0.12373,5.34
+Adult Income,Compound,shift_iforest_anom,Shift,0.19793,8.54
+Adult Income,Compound,shift_rare_cat_frac,Shift,0.08826,3.81
+Adult Income,Compound,unc_max_prob,Uncertainty,0.87626,37.81
+Adult Income,Compound,unc_entropy,Uncertainty,0.29498,12.73
+Adult Income,Compound,unc_margin,Uncertainty,0.0835,3.6
+Adult Income,Compound,unc_logit_abs,Uncertainty,0.0,0.0
+Adult Income,Compound,unc_ens_std,Uncertainty,0.22482,9.7
+Adult Income,Compound,stab_local_flip_rate,Stability,0.06765,2.92
+Adult Income,Natural Shift,dq_missing_frac,Quality,0.06098,2.43
+Adult Income,Natural Shift,dq_range_violation_frac,Quality,0.03007,1.2
+Adult Income,Natural Shift,dq_max_abs_z,Quality,0.10326,4.12
+Adult Income,Natural Shift,dq_mean_abs_z,Quality,0.06116,2.44
+Adult Income,Natural Shift,shift_mahalanobis,Shift,0.04774,1.91
+Adult Income,Natural Shift,shift_knn_dist,Shift,0.06583,2.63
+Adult Income,Natural Shift,shift_iforest_anom,Shift,0.16837,6.72
+Adult Income,Natural Shift,shift_rare_cat_frac,Shift,0.03718,1.48
+Adult Income,Natural Shift,unc_max_prob,Uncertainty,1.1855,47.33
+Adult Income,Natural Shift,unc_entropy,Uncertainty,0.45552,18.19
+Adult Income,Natural Shift,unc_margin,Uncertainty,0.12338,4.93
+Adult Income,Natural Shift,unc_logit_abs,Uncertainty,0.0,0.0
+Adult Income,Natural Shift,unc_ens_std,Uncertainty,0.12648,5.05
+Adult Income,Natural Shift,stab_local_flip_rate,Stability,0.03927,1.57
+Beijing PM2.5,Clean,dq_missing_frac,Quality,0.03923,1.74
+Beijing PM2.5,Clean,dq_range_violation_frac,Quality,0.29309,13.01
+Beijing PM2.5,Clean,dq_max_abs_z,Quality,0.07647,3.39
+Beijing PM2.5,Clean,dq_mean_abs_z,Quality,0.19023,8.44
+Beijing PM2.5,Clean,shift_mahalanobis,Shift,0.13331,5.92
+Beijing PM2.5,Clean,shift_knn_dist,Shift,0.17085,7.58
+Beijing PM2.5,Clean,shift_iforest_anom,Shift,0.15359,6.82
+Beijing PM2.5,Clean,shift_rare_cat_frac,Shift,0.00716,0.32
+Beijing PM2.5,Clean,unc_max_prob,Uncertainty,0.60059,26.66
+Beijing PM2.5,Clean,unc_entropy,Uncertainty,0.17852,7.93
+Beijing PM2.5,Clean,unc_margin,Uncertainty,0.0567,2.52
+Beijing PM2.5,Clean,unc_logit_abs,Uncertainty,0.00277,0.12
+Beijing PM2.5,Clean,unc_ens_std,Uncertainty,0.22919,10.17
+Beijing PM2.5,Clean,stab_local_flip_rate,Stability,0.12087,5.37
+Beijing PM2.5,Compound,dq_missing_frac,Quality,0.05261,3.33
+Beijing PM2.5,Compound,dq_range_violation_frac,Quality,0.29719,18.83
+Beijing PM2.5,Compound,dq_max_abs_z,Quality,0.05805,3.68
+Beijing PM2.5,Compound,dq_mean_abs_z,Quality,0.10029,6.35
+Beijing PM2.5,Compound,shift_mahalanobis,Shift,0.16212,10.27
+Beijing PM2.5,Compound,shift_knn_dist,Shift,0.12827,8.13
+Beijing PM2.5,Compound,shift_iforest_anom,Shift,0.06563,4.16
+Beijing PM2.5,Compound,shift_rare_cat_frac,Shift,0.00743,0.47
+Beijing PM2.5,Compound,unc_max_prob,Uncertainty,0.29327,18.58
+Beijing PM2.5,Compound,unc_entropy,Uncertainty,0.08785,5.57
+Beijing PM2.5,Compound,unc_margin,Uncertainty,0.02258,1.43
+Beijing PM2.5,Compound,unc_logit_abs,Uncertainty,0.00204,0.13
+Beijing PM2.5,Compound,unc_ens_std,Uncertainty,0.21259,13.47
+Beijing PM2.5,Compound,stab_local_flip_rate,Stability,0.08866,5.62
+Beijing PM2.5,Natural Shift,dq_missing_frac,Quality,0.0389,1.86
+Beijing PM2.5,Natural Shift,dq_range_violation_frac,Quality,0.27228,13.03
+Beijing PM2.5,Natural Shift,dq_max_abs_z,Quality,0.07811,3.74
+Beijing PM2.5,Natural Shift,dq_mean_abs_z,Quality,0.17506,8.37
+Beijing PM2.5,Natural Shift,shift_mahalanobis,Shift,0.13678,6.54
+Beijing PM2.5,Natural Shift,shift_knn_dist,Shift,0.15383,7.36
+Beijing PM2.5,Natural Shift,shift_iforest_anom,Shift,0.12417,5.94
+Beijing PM2.5,Natural Shift,shift_rare_cat_frac,Shift,0.00614,0.29
+Beijing PM2.5,Natural Shift,unc_max_prob,Uncertainty,0.56226,26.9
+Beijing PM2.5,Natural Shift,unc_entropy,Uncertainty,0.16459,7.87
+Beijing PM2.5,Natural Shift,unc_margin,Uncertainty,0.05245,2.51
+Beijing PM2.5,Natural Shift,unc_logit_abs,Uncertainty,0.00244,0.12
+Beijing PM2.5,Natural Shift,unc_ens_std,Uncertainty,0.2012,9.63
+Beijing PM2.5,Natural Shift,stab_local_flip_rate,Stability,0.12207,5.84
+Electricity ELEC2,Clean,dq_missing_frac,Quality,0.04353,1.84
+Electricity ELEC2,Clean,dq_range_violation_frac,Quality,0.48884,20.7
+Electricity ELEC2,Clean,dq_max_abs_z,Quality,0.08101,3.43
+Electricity ELEC2,Clean,dq_mean_abs_z,Quality,0.36119,15.3
+Electricity ELEC2,Clean,shift_mahalanobis,Shift,0.18404,7.79
+Electricity ELEC2,Clean,shift_knn_dist,Shift,0.08231,3.49
+Electricity ELEC2,Clean,shift_iforest_anom,Shift,0.09371,3.97
+Electricity ELEC2,Clean,shift_rare_cat_frac,Shift,0.08232,3.49
+Electricity ELEC2,Clean,unc_max_prob,Uncertainty,0.13935,5.9
+Electricity ELEC2,Clean,unc_entropy,Uncertainty,0.15548,6.58
+Electricity ELEC2,Clean,unc_margin,Uncertainty,0.00993,0.42
+Electricity ELEC2,Clean,unc_logit_abs,Uncertainty,0.00202,0.09
+Electricity ELEC2,Clean,unc_ens_std,Uncertainty,0.16633,7.04
+Electricity ELEC2,Clean,stab_local_flip_rate,Stability,0.47131,19.96
+Electricity ELEC2,Compound,dq_missing_frac,Quality,0.07158,2.9
+Electricity ELEC2,Compound,dq_range_violation_frac,Quality,0.40805,16.53
+Electricity ELEC2,Compound,dq_max_abs_z,Quality,0.07664,3.11
+Electricity ELEC2,Compound,dq_mean_abs_z,Quality,0.37621,15.24
+Electricity ELEC2,Compound,shift_mahalanobis,Shift,0.33607,13.62
+Electricity ELEC2,Compound,shift_knn_dist,Shift,0.13592,5.51
+Electricity ELEC2,Compound,shift_iforest_anom,Shift,0.11948,4.84
+Electricity ELEC2,Compound,shift_rare_cat_frac,Shift,0.17572,7.12
+Electricity ELEC2,Compound,unc_max_prob,Uncertainty,0.06994,2.83
+Electricity ELEC2,Compound,unc_entropy,Uncertainty,0.0746,3.02
+Electricity ELEC2,Compound,unc_margin,Uncertainty,0.00963,0.39
+Electricity ELEC2,Compound,unc_logit_abs,Uncertainty,0.00211,0.09
+Electricity ELEC2,Compound,unc_ens_std,Uncertainty,0.20658,8.37
+Electricity ELEC2,Compound,stab_local_flip_rate,Stability,0.4057,16.44
+Electricity ELEC2,Natural Shift,dq_missing_frac,Quality,0.03553,1.36
+Electricity ELEC2,Natural Shift,dq_range_violation_frac,Quality,0.36238,13.87
+Electricity ELEC2,Natural Shift,dq_max_abs_z,Quality,0.0805,3.08
+Electricity ELEC2,Natural Shift,dq_mean_abs_z,Quality,0.40906,15.65
+Electricity ELEC2,Natural Shift,shift_mahalanobis,Shift,0.49978,19.12
+Electricity ELEC2,Natural Shift,shift_knn_dist,Shift,0.08239,3.15
+Electricity ELEC2,Natural Shift,shift_iforest_anom,Shift,0.17725,6.78
+Electricity ELEC2,Natural Shift,shift_rare_cat_frac,Shift,0.21073,8.06
+Electricity ELEC2,Natural Shift,unc_max_prob,Uncertainty,0.05974,2.29
+Electricity ELEC2,Natural Shift,unc_entropy,Uncertainty,0.05544,2.12
+Electricity ELEC2,Natural Shift,unc_margin,Uncertainty,0.00688,0.26
+Electricity ELEC2,Natural Shift,unc_logit_abs,Uncertainty,0.00258,0.1
+Electricity ELEC2,Natural Shift,unc_ens_std,Uncertainty,0.18275,6.99
+Electricity ELEC2,Natural Shift,stab_local_flip_rate,Stability,0.44847,17.16

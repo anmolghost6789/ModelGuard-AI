@@ -1,0 +1,16 @@
+dataset,corruption_type,base_acc,fail_rate,msp_auroc,meta_xgb_auroc,delta_auroc,msp_aurc,meta_xgb_aurc
+Adult Income,missingness,0.853,0.147,0.8416,0.8427,0.0011,0.0429,0.0421
+Adult Income,gaussian_noise,0.8475,0.1525,0.8287,0.8327,0.004,0.0478,0.0467
+Adult Income,extreme_outliers,0.8537,0.1463,0.844,0.8528,0.0088,0.042,0.0405
+Adult Income,covariate_shift,0.7915,0.2085,0.6782,0.821,0.1428,0.1239,0.0783
+Adult Income,compound,0.7079,0.2921,0.7515,0.8166,0.0651,0.1475,0.1235
+Beijing PM2.5,missingness,0.7219,0.2781,0.6913,0.6758,-0.0155,0.1745,0.1771
+Beijing PM2.5,gaussian_noise,0.6829,0.3171,0.6746,0.6361,-0.0385,0.2125,0.2307
+Beijing PM2.5,extreme_outliers,0.7575,0.2425,0.725,0.7101,-0.0149,0.1335,0.1349
+Beijing PM2.5,covariate_shift,0.6067,0.3933,0.5837,0.6137,0.0301,0.3459,0.3146
+Beijing PM2.5,compound,0.5868,0.4132,0.5786,0.5746,-0.004,0.3618,0.3603
+Electricity ELEC2,missingness,0.743,0.257,0.6938,0.7009,0.007,0.1598,0.1542
+Electricity ELEC2,gaussian_noise,0.7268,0.2732,0.6583,0.6795,0.0212,0.1912,0.1756
+Electricity ELEC2,extreme_outliers,0.7568,0.2432,0.6794,0.6894,0.01,0.1554,0.1467
+Electricity ELEC2,covariate_shift,0.6619,0.3381,0.6161,0.6924,0.0763,0.2814,0.2276
+Electricity ELEC2,compound,0.63,0.37,0.617,0.6586,0.0415,0.3046,0.2672

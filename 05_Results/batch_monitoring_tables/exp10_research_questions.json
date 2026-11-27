@@ -1,0 +1,42 @@
+{
+  "RQ1": {
+    "Question": "How do data quality degradation and distribution shift impact primary ML performance across domains?",
+    "Supported": true,
+    "Empirical Evidence": "Across 4 real-world datasets, directional covariate shifts and noise degrade Macro F1 severely (up to 77.1% under controlled stress, and naturally in Beijing PM2.5 [12/51 biweekly windows failing] and ELEC2 [44/81 weekly windows failing]). Rank correlation across all 1212 disjoint regimes shows monotonic associations with degradation (mean PSI Spearman r=0.406, p=2.34e-49; mean entropy r=0.188, p=4.44e-11)."
+  },
+  "RQ2": {
+    "Question": "Is prediction uncertainty statistically significantly elevated on misclassified samples?",
+    "Supported": true,
+    "Empirical Evidence": "Across all 4 datasets, prediction errors exhibit higher Shannon entropy than correct predictions (Mann-Whitney U test p < 1e-15 on every dataset; e.g., Bike Sharing: 0.963 vs 0.674; Adult Income: 0.857 vs 0.415)."
+  },
+  "RQ3": {
+    "Question": "Does fusing observable Quality, Shift, and Uncertainty outperform unimodal & literature baselines?",
+    "Supported": true,
+    "Empirical Evidence": "Under strict StratifiedGroupKFold (zero window overlap), the 3-Pillar Composite detector achieves ROC-AUC 0.9593 and PR-AUC 0.9576, statistically significantly outperforming Drift Only (0.8998, p=0.0000), Uncertainty Only (0.9289, p=0.0000), Quality Only (0.8789), and all 5 literature baselines (best baseline ROC-AUC=0.7388)."
+  },
+  "RQ4": {
+    "Question": "Does the failure detector generalize zero-shot across unseen domains, primary models, and natural streams?",
+    "Supported": true,
+    "Empirical Evidence": "Using domain-invariant validation-centered telemetry, Leave-One-Dataset-Out (LODO) transfer achieves mean ROC-AUC 0.8156 across completely unseen domains. Cross-model transfer from Random Forest to XGBoost and Logistic Regression achieves ROC-AUC 0.9043-0.9068. On unmodified natural future streams (Beijing PM2.5 & ELEC2), in-domain failure detection achieves ROC-AUC 0.9638-0.9658."
+  },
+  "Bootstrap_Stats": {
+    "Composite_vs_DriftOnly": {
+      "mean_diff": 0.05974719288488183,
+      "ci_low": 0.04775321158051637,
+      "ci_high": 0.0729295460592358,
+      "p_value_one_sided": 0.0
+    },
+    "Composite_vs_UncertaintyOnly": {
+      "mean_diff": 0.030063871361891016,
+      "ci_low": 0.02126859003863211,
+      "ci_high": 0.03981311574469084,
+      "p_value_one_sided": 0.0
+    },
+    "Composite_vs_QualityOnly": {
+      "mean_diff": 0.08098367195345628,
+      "ci_low": 0.06562616928315858,
+      "ci_high": 0.09763945126043191,
+      "p_value_one_sided": 0.0
+    }
+  }
+}

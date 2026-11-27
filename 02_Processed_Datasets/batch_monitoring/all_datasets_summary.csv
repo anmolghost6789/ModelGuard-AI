@@ -1,0 +1,5 @@
+Dataset,Domain,Total Clean Rows,Features (Num/Cat),Train Rows,Val Rows,Test Rows,Future Rows,Natural Missing Cells (Raw)
+UCI Bike Sharing (Mobility),Urban Mobility Telemetry,17379,4 / 7,8645,2176,2182,4376,0
+UCI Beijing PM2.5 (IoT Sensors),Environmental Sensor Telemetry,41757,6 / 4,16123,4218,4077,17339,2067
+NSW Electricity ELEC2 (Grid),Energy Grid Concept Drift,45312,6 / 1,12000,3000,3000,27312,0
+UCI Adult Census (Tabular),Socio-Economic Tabular Data,48842,5 / 6,20000,6953,6953,14936,6465

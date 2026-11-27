@@ -1,0 +1,4 @@
+dataset,total_rows,num_features,cat_features,transformed_dim,raw_missing_cell_pct,shift_definition,train_n,train_pos_rate,meta_train_n,meta_train_pos_rate,test_clean_n,test_clean_pos_rate,test_shift_n,test_shift_pos_rate
+adult_income,48842,5,7,41,1.1,Cohort shift: Private sector -> Non-Private & missing workclass,18648,0.2179,6866,0.2179,8392,0.2178,14936,0.2879
+beijing_pm25,41757,8,1,12,2.38,Temporal shift: 2010-2012 -> 2013-2014 seasonal meteorological drift,16123,0.5026,4217,0.438,4078,0.5132,17339,0.4847
+electricity_elec2,45312,6,1,13,0.0,Concept drift: Pre-interconnect (0-17.4k) -> Active interconnect (17.4k+),10000,0.4333,3700,0.4795,3700,0.4014,27888,0.417

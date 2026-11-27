@@ -1,0 +1,48 @@
+\begin{table*}[t]
+\centering
+\caption{Generalization Across Base Classifier Families (Meta-XGB vs. MSP Baseline)}
+\label{tab:base_generalization}
+\begin{tabular}{lllrrrrrrrr}
+\toprule
+dataset & base\_model & regime & fail\_rate & msp\_auroc & meta\_xgb\_auroc & delta\_auroc & msp\_aurc & meta\_xgb\_aurc & msp\_pr\_auc & meta\_xgb\_pr\_auc \\
+\midrule
+Adult Income & Random Forest & Clean & 0.127300 & 0.850100 & 0.847000 & -0.003000 & 0.034200 & 0.034500 & 0.380100 & 0.368800 \\
+Adult Income & Random Forest & Compound & 0.279800 & 0.752100 & 0.816000 & 0.063900 & 0.139900 & 0.117400 & 0.469400 & 0.623700 \\
+Adult Income & Random Forest & Natural Shift & 0.167600 & 0.813600 & 0.802900 & -0.010700 & 0.058200 & 0.060500 & 0.404500 & 0.380700 \\
+Adult Income & Random Forest & Mixed Stream & 0.186600 & 0.805700 & 0.825600 & 0.019900 & 0.068100 & 0.063500 & 0.413500 & 0.495700 \\
+Adult Income & XGBoost & Clean & 0.121400 & 0.863500 & 0.852100 & -0.011400 & 0.029700 & 0.031900 & 0.400200 & 0.365800 \\
+Adult Income & XGBoost & Compound & 0.304300 & 0.628400 & 0.739900 & 0.111400 & 0.234100 & 0.170400 & 0.413400 & 0.535800 \\
+Adult Income & XGBoost & Natural Shift & 0.158900 & 0.826200 & 0.808400 & -0.017800 & 0.051200 & 0.055500 & 0.404200 & 0.379600 \\
+Adult Income & XGBoost & Mixed Stream & 0.187500 & 0.752900 & 0.810000 & 0.057100 & 0.089600 & 0.068100 & 0.381800 & 0.451700 \\
+Adult Income & Logistic Regression & Clean & 0.136900 & 0.845000 & 0.848100 & 0.003100 & 0.038300 & 0.037800 & 0.399900 & 0.399400 \\
+Adult Income & Logistic Regression & Compound & 0.276000 & 0.680300 & 0.762200 & 0.081900 & 0.182200 & 0.134400 & 0.414200 & 0.500600 \\
+Adult Income & Logistic Regression & Natural Shift & 0.211000 & 0.772700 & 0.771500 & -0.001300 & 0.090700 & 0.090000 & 0.411000 & 0.406000 \\
+Adult Income & Logistic Regression & Mixed Stream & 0.208600 & 0.759000 & 0.794500 & 0.035500 & 0.098200 & 0.081900 & 0.403400 & 0.443200 \\
+Beijing PM2.5 & Random Forest & Clean & 0.221200 & 0.738300 & 0.715800 & -0.022500 & 0.115400 & 0.118900 & 0.419100 & 0.352100 \\
+Beijing PM2.5 & Random Forest & Compound & 0.400200 & 0.561200 & 0.557200 & -0.004100 & 0.364500 & 0.359700 & 0.464500 & 0.443700 \\
+Beijing PM2.5 & Random Forest & Natural Shift & 0.251600 & 0.709400 & 0.708000 & -0.001400 & 0.145100 & 0.143800 & 0.411400 & 0.390600 \\
+Beijing PM2.5 & Random Forest & Mixed Stream & 0.270500 & 0.690600 & 0.698300 & 0.007700 & 0.168800 & 0.160300 & 0.420800 & 0.398700 \\
+Beijing PM2.5 & XGBoost & Clean & 0.201600 & 0.739700 & 0.722500 & -0.017200 & 0.100700 & 0.107300 & 0.369200 & 0.355800 \\
+Beijing PM2.5 & XGBoost & Compound & 0.409800 & 0.552100 & 0.549200 & -0.003000 & 0.377100 & 0.378500 & 0.450600 & 0.451400 \\
+Beijing PM2.5 & XGBoost & Natural Shift & 0.238800 & 0.735200 & 0.714800 & -0.020400 & 0.124600 & 0.132900 & 0.416900 & 0.389800 \\
+Beijing PM2.5 & XGBoost & Mixed Stream & 0.260200 & 0.679600 & 0.706900 & 0.027300 & 0.170800 & 0.149700 & 0.400500 & 0.402900 \\
+Beijing PM2.5 & Logistic Regression & Clean & 0.242300 & 0.684100 & 0.683400 & -0.000700 & 0.151300 & 0.148100 & 0.381200 & 0.366100 \\
+Beijing PM2.5 & Logistic Regression & Compound & 0.433800 & 0.579400 & 0.560500 & -0.018900 & 0.381200 & 0.394500 & 0.489600 & 0.477400 \\
+Beijing PM2.5 & Logistic Regression & Natural Shift & 0.304300 & 0.680100 & 0.676400 & -0.003700 & 0.196300 & 0.197000 & 0.437700 & 0.434700 \\
+Beijing PM2.5 & Logistic Regression & Mixed Stream & 0.315100 & 0.620400 & 0.669400 & 0.049000 & 0.249300 & 0.209500 & 0.416500 & 0.438200 \\
+Electricity ELEC2 & Random Forest & Clean & 0.229500 & 0.694000 & 0.688700 & -0.005300 & 0.137800 & 0.136600 & 0.378600 & 0.360500 \\
+Electricity ELEC2 & Random Forest & Compound & 0.358400 & 0.611200 & 0.647400 & 0.036200 & 0.295400 & 0.266000 & 0.450100 & 0.488700 \\
+Electricity ELEC2 & Random Forest & Natural Shift & 0.283500 & 0.579000 & 0.619700 & 0.040700 & 0.239700 & 0.221100 & 0.355300 & 0.383800 \\
+Electricity ELEC2 & Random Forest & Mixed Stream & 0.285700 & 0.588600 & 0.631900 & 0.043300 & 0.238400 & 0.215600 & 0.367500 & 0.396800 \\
+Electricity ELEC2 & XGBoost & Clean & 0.237000 & 0.724100 & 0.703700 & -0.020400 & 0.132000 & 0.138600 & 0.418000 & 0.391800 \\
+Electricity ELEC2 & XGBoost & Compound & 0.360300 & 0.609200 & 0.649700 & 0.040400 & 0.297300 & 0.263100 & 0.449200 & 0.483500 \\
+Electricity ELEC2 & XGBoost & Natural Shift & 0.284600 & 0.577800 & 0.614600 & 0.036700 & 0.243700 & 0.219400 & 0.352300 & 0.378700 \\
+Electricity ELEC2 & XGBoost & Mixed Stream & 0.287600 & 0.586400 & 0.631400 & 0.045000 & 0.242900 & 0.213300 & 0.366600 & 0.396100 \\
+Electricity ELEC2 & Logistic Regression & Clean & 0.251900 & 0.752100 & 0.693600 & -0.058500 & 0.121000 & 0.152200 & 0.438600 & 0.398200 \\
+Electricity ELEC2 & Logistic Regression & Compound & 0.354900 & 0.633900 & 0.670100 & 0.036200 & 0.274500 & 0.245700 & 0.462000 & 0.500400 \\
+Electricity ELEC2 & Logistic Regression & Natural Shift & 0.286000 & 0.634500 & 0.589000 & -0.045500 & 0.200400 & 0.238300 & 0.375800 & 0.363400 \\
+Electricity ELEC2 & Logistic Regression & Mixed Stream & 0.289700 & 0.627600 & 0.612700 & -0.015000 & 0.211600 & 0.228800 & 0.385200 & 0.387300 \\
+\bottomrule
+\end{tabular}
+
+\end{table*}

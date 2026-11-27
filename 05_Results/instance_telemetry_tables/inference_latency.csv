@@ -1,0 +1,4 @@
+dataset,n_instances,total_ms,ms_per_instance
+Adult Income,2000,332.33,0.1662
+Beijing PM2.5,2000,358.37,0.1792
+Electricity ELEC2,2000,374.12,0.1871

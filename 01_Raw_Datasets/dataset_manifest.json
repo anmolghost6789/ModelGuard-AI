@@ -1,0 +1,57 @@
+{
+  "bike_sharing": {
+    "name": "UCI Bike Sharing Dataset (ID 275)",
+    "domain": "Urban Mobility & Demand Telemetry",
+    "download_url": "https://archive.ics.uci.edu/static/public/275/bike+sharing+dataset.zip",
+    "landing_url": "https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset",
+    "citation": "Fanaee-T & Gama (2013), Progress in Artificial Intelligence",
+    "size_bytes": 279992,
+    "sha256": "b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401",
+    "files": [
+      "Readme.txt",
+      "day.csv",
+      "hour.csv"
+    ]
+  },
+  "beijing_pm25": {
+    "name": "UCI Beijing PM2.5 Air Quality Dataset (ID 381)",
+    "domain": "Environmental IoT Sensor Telemetry (Natural Missingness & Drift)",
+    "download_url": "https://archive.ics.uci.edu/static/public/381/beijing+pm2+5+data.zip",
+    "landing_url": "https://archive.ics.uci.edu/dataset/381/beijing+pm2+5+data",
+    "citation": "Liang et al. (2015), Proc. Royal Society A",
+    "size_bytes": 2010658,
+    "sha256": "40cdd29c24918e855133dce280ff59779bb0b5852898e05bafcf422a4cc0a175",
+    "files": [
+      "PRSA_data_2010.1.1-2014.12.31.csv"
+    ]
+  },
+  "electricity_elec2": {
+    "name": "Australian NSW Electricity Market (ELEC2, OpenML ID 151)",
+    "domain": "Energy Grid & Temporal Concept Drift",
+    "download_url": "https://maxhalford.github.io/files/datasets/electricity.zip",
+    "landing_url": "https://www.openml.org/d/151",
+    "citation": "Harries (1999) / Gama et al. (2004)",
+    "size_bytes": 714469,
+    "sha256": "67f1717e40fca99f4dea6aa88c3de6ce47256c352635c66e3fe111da065407e9",
+    "files": [
+      "electricity.csv"
+    ]
+  },
+  "adult_income": {
+    "name": "UCI Adult Census Income Dataset (ID 2)",
+    "domain": "Socio-Economic Tabular Data (Demographic Shift & Natural Missingness)",
+    "url": "https://archive.ics.uci.edu/static/public/2/adult.zip",
+    "landing_url": "https://archive.ics.uci.edu/dataset/2/adult",
+    "citation": "Becker & Kohavi (1996), UCI ML Repository",
+    "download_url": "https://archive.ics.uci.edu/static/public/2/adult.zip",
+    "size_bytes": 620237,
+    "sha256": "7537312dd56c2b98035880805ce99e68183a30ee468aa5329d6df0fbb3cc21bb",
+    "files": [
+      "Index",
+      "adult.data",
+      "adult.names",
+      "adult.test",
+      "old.adult.names"
+    ]
+  }
+}

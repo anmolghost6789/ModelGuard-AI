@@ -1,0 +1,40 @@
+Dataset,dataset_key,Feature,Type,KS Statistic,KS p-value,JS Divergence,Wasserstein Norm,PSI,Severity
+UCI Bike Sharing (Mobility),bike_sharing,temp,numerical,0.1504127970749543,1.6396926342135425e-46,,0.28717454939359127,0.39823677981689287,High
+UCI Bike Sharing (Mobility),bike_sharing,atemp,numerical,0.1438987202925046,1.3538666258092973e-42,,0.2821017413979415,0.3202949173248601,High
+UCI Bike Sharing (Mobility),bike_sharing,hum,numerical,0.08637842778793425,1.3393658502903e-15,,0.1844897438627246,0.106871430412626,Medium
+UCI Bike Sharing (Mobility),bike_sharing,windspeed,numerical,0.11312979890310787,1.831419007011021e-26,,0.2595175307205487,0.07106922892022112,Low
+UCI Bike Sharing (Mobility),bike_sharing,season,categorical,,,0.5852623458193505,,8.522470879922592,High
+UCI Bike Sharing (Mobility),bike_sharing,mnth,categorical,,,0.8358481597154965,,11.889688012904923,High
+UCI Bike Sharing (Mobility),bike_sharing,hr,categorical,,,0.00011002558963980496,,0.0006102923066898178,Low
+UCI Bike Sharing (Mobility),bike_sharing,holiday,categorical,,,0.0004950997598683098,,0.0027560990514299923,Low
+UCI Bike Sharing (Mobility),bike_sharing,weekday,categorical,,,5.737078039904812e-05,,0.00031815181530224203,Low
+UCI Bike Sharing (Mobility),bike_sharing,workingday,categorical,,,1.2931821786745499e-05,,7.170991493890185e-05,Low
+UCI Bike Sharing (Mobility),bike_sharing,weathersit,categorical,,,0.0012613161601551385,,0.0065341107752225815,Low
+UCI Beijing PM2.5 (IoT Sensors),beijing_pm25,DEWP,numerical,0.04812036449622237,3.004301123027732e-08,,0.06199573062996736,0.030010964332028885,Low
+UCI Beijing PM2.5 (IoT Sensors),beijing_pm25,TEMP,numerical,0.02922569929061654,0.002587490371481126,,0.04013875241080647,0.01855256834489542,Low
+UCI Beijing PM2.5 (IoT Sensors),beijing_pm25,PRES,numerical,0.04471307457177465,3.5154059675012446e-07,,0.061800352194193324,0.014037572154266152,Low
+UCI Beijing PM2.5 (IoT Sensors),beijing_pm25,Iws,numerical,0.07597883384278215,6.238101516271398e-20,,0.14007083832419354,0.04071737282433213,Low
+UCI Beijing PM2.5 (IoT Sensors),beijing_pm25,Is,numerical,0.0033702866370608486,0.9999999999836897,,0.038165658688218966,0.0,Low
+UCI Beijing PM2.5 (IoT Sensors),beijing_pm25,Ir,numerical,0.010058296326200922,0.8233385877527037,,0.0467925450869243,0.0,Low
+UCI Beijing PM2.5 (IoT Sensors),beijing_pm25,month,categorical,,,0.004837127234996948,,0.027023070130042025,Low
+UCI Beijing PM2.5 (IoT Sensors),beijing_pm25,day,categorical,,,0.0005247977484105963,,0.002911172339279811,Low
+UCI Beijing PM2.5 (IoT Sensors),beijing_pm25,hour,categorical,,,0.010124373317384592,,0.05633585480670242,Low
+UCI Beijing PM2.5 (IoT Sensors),beijing_pm25,cbwd,categorical,,,0.003614398362414873,,0.02006947921479302,Low
+NSW Electricity ELEC2 (Grid),electricity_elec2,period,numerical,0.02190000000000003,0.03420640920051565,,0.037951558561986364,4.6364915484294515e-06,Low
+NSW Electricity ELEC2 (Grid),electricity_elec2,nswprice,numerical,0.5205372583479789,0.0,,0.8775166301185262,1.2804908763394094,High
+NSW Electricity ELEC2 (Grid),electricity_elec2,nswdemand,numerical,0.06347545401288812,3.023929292013036e-15,,0.10292142472359161,0.031411505613994695,Low
+NSW Electricity ELEC2 (Grid),electricity_elec2,vicprice,numerical,0.7192442882249561,0.0,,10.0,0.0,High
+NSW Electricity ELEC2 (Grid),electricity_elec2,vicdemand,numerical,0.5057483889865261,0.0,,10.0,0.0,High
+NSW Electricity ELEC2 (Grid),electricity_elec2,transfer,numerical,0.763437316930287,0.0,,10.0,0.0,High
+NSW Electricity ELEC2 (Grid),electricity_elec2,day,categorical,,,4.029055847648475e-05,,0.00022342506277868283,Low
+UCI Adult Census (Tabular),adult_income,age,numerical,0.17649501874665247,1.5367216712616817e-102,,0.4549866904769496,0.17688086680294823,Medium
+UCI Adult Census (Tabular),adult_income,education_num,numerical,0.10738725227637924,4.4996396221554724e-38,,0.2571565806691535,0.06832161171682292,Low
+UCI Adult Census (Tabular),adult_income,capital_gain,numerical,0.023154793786823835,0.03546064555447859,,0.08431319208763167,0.0,Low
+UCI Adult Census (Tabular),adult_income,capital_loss,numerical,0.009152544188537837,0.909312139839965,,0.045586304737783856,0.0,Low
+UCI Adult Census (Tabular),adult_income,hours_per_week,numerical,0.06717600428494919,3.844279505461002e-15,,0.24530197379469104,0.05532670852703024,Low
+UCI Adult Census (Tabular),adult_income,workclass,categorical,,,0.9999218512723465,,16.669815716018284,High
+UCI Adult Census (Tabular),adult_income,marital_status,categorical,,,0.012102805077989496,,0.06738402566007655,Low
+UCI Adult Census (Tabular),adult_income,occupation,categorical,,,0.18513476616187538,,1.9737131221427482,High
+UCI Adult Census (Tabular),adult_income,relationship,categorical,,,0.009055230685617347,,0.050368314630616064,Low
+UCI Adult Census (Tabular),adult_income,race,categorical,,,0.0009789159848327437,,0.0055110121175795555,Low
+UCI Adult Census (Tabular),adult_income,sex,categorical,,,0.0011778152268641256,,0.006533979838557838,Low

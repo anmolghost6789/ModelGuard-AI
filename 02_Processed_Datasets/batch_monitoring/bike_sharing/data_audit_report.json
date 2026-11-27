@@ -1,0 +1,48 @@
+{
+  "raw_rows": 17379,
+  "raw_cols": 17,
+  "raw_missing_cells": 0,
+  "raw_duplicate_rows": 0,
+  "clean_rows": 17379,
+  "clean_cols": 12,
+  "clean_missing_cells": 0,
+  "clean_duplicate_rows": 18,
+  "dropped_leakage_or_id_cols": [
+    "instant",
+    "casual",
+    "registered",
+    "yr"
+  ],
+  "cleaning_notes": [
+    "Removed arithmetic leakage columns casual + registered (exact sum = cnt).",
+    "Removed sequential index 'instant' and year flag 'yr' to prevent timeline memorization.",
+    "Defined binary high-demand target using strictly 2011 training median cnt >= 109.0."
+  ],
+  "window_size": 168,
+  "splits": {
+    "train": {
+      "rows": 8645,
+      "pos_rate": 0.5017929438982071,
+      "raw_missing_rate": 0.0,
+      "label": "2011-01 to 2011-12"
+    },
+    "val": {
+      "rows": 2176,
+      "pos_rate": 0.5510110294117647,
+      "raw_missing_rate": 0.0,
+      "label": "Q1 2012"
+    },
+    "test": {
+      "rows": 2182,
+      "pos_rate": 0.6842346471127406,
+      "raw_missing_rate": 0.0,
+      "label": "Q2 2012"
+    },
+    "future": {
+      "rows": 4376,
+      "pos_rate": 0.6809872029250457,
+      "raw_missing_rate": 0.0,
+      "label": "H2 2012 (26 weekly batches)"
+    }
+  }
+}

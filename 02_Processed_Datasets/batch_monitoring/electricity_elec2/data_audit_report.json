@@ -1,0 +1,45 @@
+{
+  "raw_rows": 45312,
+  "raw_cols": 9,
+  "raw_missing_cells": 0,
+  "raw_duplicate_rows": 0,
+  "clean_rows": 45312,
+  "clean_cols": 8,
+  "clean_missing_cells": 0,
+  "clean_duplicate_rows": 1,
+  "dropped_leakage_or_id_cols": [
+    "date",
+    "class"
+  ],
+  "cleaning_notes": [
+    "Removed normalized 'date' timestamp column to prevent temporal index memorization.",
+    "Preserved natural market interconnect regime transition in vicprice/transfer for authentic shift evaluation."
+  ],
+  "window_size": 336,
+  "splits": {
+    "train": {
+      "rows": 12000,
+      "pos_rate": 0.4385833333333333,
+      "raw_missing_rate": 0.0,
+      "label": "Intervals 0-11,999"
+    },
+    "val": {
+      "rows": 3000,
+      "pos_rate": 0.475,
+      "raw_missing_rate": 0.0,
+      "label": "Intervals 12,000-14,999"
+    },
+    "test": {
+      "rows": 3000,
+      "pos_rate": 0.3983333333333333,
+      "raw_missing_rate": 0.0,
+      "label": "Intervals 15,000-17,999"
+    },
+    "future": {
+      "rows": 27312,
+      "pos_rate": 0.41571470415934386,
+      "raw_missing_rate": 0.0,
+      "label": "Intervals 18,000-45,311 (81 weekly batches)"
+    }
+  }
+}

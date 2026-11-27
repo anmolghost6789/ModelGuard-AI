@@ -1,0 +1,48 @@
+{
+  "raw_rows": 48842,
+  "raw_cols": 15,
+  "raw_missing_cells": 6465,
+  "raw_duplicate_rows": 29,
+  "clean_rows": 48842,
+  "clean_cols": 12,
+  "clean_missing_cells": 5608,
+  "clean_duplicate_rows": 7023,
+  "dropped_leakage_or_id_cols": [
+    "fnlwgt",
+    "education",
+    "native_country",
+    "income"
+  ],
+  "cleaning_notes": [
+    "Converted '?' sentinel strings into explicit NaN values to expose genuine natural missingness (workclass, occupation).",
+    "Dropped census sampling weight 'fnlwgt' (non-causal survey weight) and redundant text column 'education' (captured by education_num).",
+    "Evaluates real demographic domain shift: trained on Private sector, evaluated on Government, Self-Employed, and Missing-Workclass cohorts."
+  ],
+  "window_size": 300,
+  "splits": {
+    "train": {
+      "rows": 20000,
+      "pos_rate": 0.2166,
+      "raw_missing_rate": 0.0,
+      "label": "Private Sector (20,000)"
+    },
+    "val": {
+      "rows": 6953,
+      "pos_rate": 0.2210556594275852,
+      "raw_missing_rate": 0.0,
+      "label": "Private Holdout Val (6,953)"
+    },
+    "test": {
+      "rows": 6953,
+      "pos_rate": 0.21832302603192866,
+      "raw_missing_rate": 0.0,
+      "label": "Private Clean Test (6,953)"
+    },
+    "future": {
+      "rows": 14936,
+      "pos_rate": 0.2878950187466524,
+      "raw_missing_rate": 0.034133515119053416,
+      "label": "Non-Private & Missing Cohorts (14,936)"
+    }
+  }
+}

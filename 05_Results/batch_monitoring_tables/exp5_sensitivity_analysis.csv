@@ -1,0 +1,17 @@
+Dataset,Failure Cutoff,Failure Batches,Total Batches,Failure Rate %
+UCI Bike Sharing (Mobility),>=10% Rel Macro-F1 Drop,206,288,71.5
+UCI Bike Sharing (Mobility),>=15% Rel Macro-F1 Drop,191,288,66.3
+UCI Bike Sharing (Mobility),>=20% Rel Macro-F1 Drop,179,288,62.2
+UCI Bike Sharing (Mobility),>=25% Rel Macro-F1 Drop,164,288,56.9
+UCI Beijing PM2.5 (IoT Sensors),>=10% Rel Macro-F1 Drop,163,324,50.3
+UCI Beijing PM2.5 (IoT Sensors),>=15% Rel Macro-F1 Drop,128,324,39.5
+UCI Beijing PM2.5 (IoT Sensors),>=20% Rel Macro-F1 Drop,99,324,30.6
+UCI Beijing PM2.5 (IoT Sensors),>=25% Rel Macro-F1 Drop,80,324,24.7
+NSW Electricity ELEC2 (Grid),>=10% Rel Macro-F1 Drop,115,240,47.9
+NSW Electricity ELEC2 (Grid),>=15% Rel Macro-F1 Drop,87,240,36.2
+NSW Electricity ELEC2 (Grid),>=20% Rel Macro-F1 Drop,69,240,28.7
+NSW Electricity ELEC2 (Grid),>=25% Rel Macro-F1 Drop,53,240,22.1
+UCI Adult Census (Tabular),>=10% Rel Macro-F1 Drop,198,360,55.0
+UCI Adult Census (Tabular),>=15% Rel Macro-F1 Drop,160,360,44.4
+UCI Adult Census (Tabular),>=20% Rel Macro-F1 Drop,133,360,36.9
+UCI Adult Census (Tabular),>=25% Rel Macro-F1 Drop,109,360,30.3

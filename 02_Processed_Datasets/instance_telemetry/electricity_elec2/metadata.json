@@ -1,0 +1,25 @@
+{
+  "dataset": "electricity_elec2",
+  "num_cols": [
+    "period",
+    "nswprice",
+    "nswdemand",
+    "vicprice",
+    "vicdemand",
+    "transfer"
+  ],
+  "cat_cols": [
+    "day"
+  ],
+  "feature_cols": [
+    "period",
+    "nswprice",
+    "nswdemand",
+    "vicprice",
+    "vicdemand",
+    "transfer",
+    "day"
+  ],
+  "shift_description": "Concept drift: Pre-interconnect (0-17.4k) -> Active interconnect (17.4k+)",
+  "n_transformed_features": 13
+}
